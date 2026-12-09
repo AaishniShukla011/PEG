@@ -75,13 +75,13 @@ PEG binds to `0.0.0.0:8000` by default. While `python3 server.py` is running on 
    - **Linux:** `hostname -I`
 2. Open **`http://<YOUR-LOCAL-IP>:8000`** in Safari or Chrome on your phone/tablet.
 
-### 3. Deploy Online (Replit / Cloud / Docker)
+### 3. Deploy Free Online ($0, No Credit Card)
 
-| Platform | Steps |
-| :--- | :--- |
-| **Replit** | Import this GitHub repo into a Python Repl → click **Run** → click **Deploy** (`.replit` is preconfigured for Autoscale on port `8000 → 80`). |
-| **Render / Railway** | Connect GitHub repo · Start command: `python3 server.py` · Health check: `/api/health`. |
-| **Docker** | `docker build -t peg . && docker run -p 8000:8000 peg` |
+| Platform | Cost | Setup |
+| :--- | :---: | :--- |
+| **Render (Blueprint — Easiest)** | **$0** | Go to [dashboard.render.com](https://dashboard.render.com) → **New + → Blueprint** → connect `AaishniShukla011/PEG` (`render.yaml` auto-configures the Free tier). |
+| **Hugging Face Spaces (Stays awake 48h)** | **$0** | Go to [huggingface.co/new-space](https://huggingface.co/new-space) → **SDK: Docker (Blank)** → push/mirror this repo (`Dockerfile` uses port `7860` automatically). |
+| **Docker (Self-Hosted)** | **$0** | `docker build -t peg . && docker run -p 7860:7860 peg` |
 
 ### 4. Optional: Connect Neo4j AuraDB & Rebuild Data
 
